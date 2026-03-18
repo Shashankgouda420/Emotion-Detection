@@ -1,0 +1,5 @@
+flask
+flask-cors
+opencv-python
+tensorflow
+numpy==1.23.5
