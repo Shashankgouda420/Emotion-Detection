@@ -1,5 +1,5 @@
-flask
+Flask
 flask-cors
-opencv-python
-tensorflow
-numpy==1.23.5
+opencv-python-headless
+numpy==1.26.4
+tensorflow==2.16.2
